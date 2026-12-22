@@ -20,16 +20,13 @@ function applyTranslation(node) {
         return;
     }
 
-    if (translation.includes('<')) {
-        node.innerHTML = translation;
-        return;
-    }
-
     node.textContent = translation;
 }
 
 function updateLanguage() {
     document.documentElement.lang = appState.language;
+    document.querySelector(".portrait-image").alt = translateCopy("Retrato de Miguel Ángel Hidalgo", "Portrait of Miguel Ángel Hidalgo");
+    translateNavigation();
     document.querySelectorAll('[data-es][data-en]').forEach(applyTranslation);
 
     if (langToggle) {
@@ -49,6 +46,7 @@ function setMenuState(isOpen) {
     navMenu.classList.toggle('is-open', isOpen);
     hamburger.classList.toggle('is-open', isOpen);
     hamburger.setAttribute('aria-expanded', String(isOpen));
+    translateNavigation();
     document.body.classList.toggle('menu-open', isOpen);
 }
 
@@ -81,6 +79,7 @@ function updateNavbarState() {
 
 function showNotification(message, type = 'info') {
     const notification = document.createElement('div');
+    notification.setAttribute('role', type === 'error' ? 'alert' : 'status');
     notification.className = `notification notification-${type}`;
     notification.textContent = message;
     document.body.appendChild(notification);
@@ -99,35 +98,6 @@ function showNotification(message, type = 'info') {
 
 function translateCopy(spanishText, englishText) {
     return appState.language === 'es' ? spanishText : englishText;
-}
-
-function initRevealObserver() {
-    const revealNodes = document.querySelectorAll('.reveal');
-
-    if (!('IntersectionObserver' in window)) {
-        revealNodes.forEach((node) => node.classList.add('is-visible'));
-        return;
-    }
-
-    const observer = new IntersectionObserver(
-        (entries) => {
-            entries.forEach((entry) => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('is-visible');
-                    observer.unobserve(entry.target);
-                }
-            });
-        },
-        {
-            threshold: 0.16,
-            rootMargin: '0px 0px -40px 0px',
-        }
-    );
-
-    revealNodes.forEach((node, index) => {
-        node.style.transitionDelay = `${(index % 4) * 70}ms`;
-        observer.observe(node);
-    });
 }
 
 function bindEvents() {
@@ -171,23 +141,17 @@ function bindEvents() {
     );
 
     window.addEventListener('resize', () => {
-        if (window.innerWidth > 860) {
+        if (window.innerWidth > 1020) {
             setMenuState(false);
         }
     });
 
-    document.addEventListener('keydown', (event) => {
-        if (event.key === 'Escape') {
-            setMenuState(false);
-        }
-    });
 
     if (contactForm) {
         contactForm.addEventListener('submit', async (event) => {
             event.preventDefault();
 
             const submitButton = contactForm.querySelector('button[type="submit"]');
-            const previousButtonText = submitButton ? submitButton.textContent : '';
 
             if (submitButton) {
                 submitButton.disabled = true;
@@ -226,7 +190,7 @@ function bindEvents() {
             } finally {
                 if (submitButton) {
                     submitButton.disabled = false;
-                    submitButton.textContent = previousButtonText;
+                    applyTranslation(submitButton);
                 }
             }
         });
@@ -234,8 +198,65 @@ function bindEvents() {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
+    setupProjects();
     updateLanguage();
     updateNavbarState();
-    initRevealObserver();
     bindEvents();
 });
+function translateNavigation() {
+    const english = appState.language === 'en';
+    const open = hamburger.getAttribute('aria-expanded') === 'true';
+    hamburger.setAttribute('aria-label', english ? (open ? 'Close menu' : 'Open menu') : (open ? 'Cerrar menú' : 'Abrir menú'));
+    document.querySelector('.nav-brand').setAttribute('aria-label', english ? 'Home' : 'Ir al inicio');
+}
+document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && navMenu.classList.contains('is-open')) {
+        setMenuState(false);
+        hamburger.focus();
+    }
+});
+document.querySelector('.nav-brand').addEventListener('click', () => setMenuState(false));
+
+// Illustrative cabinet drawn locally, independent of the company software.
+const widthControl = document.getElementById('width');
+function drawModule() {
+    const cm = Number(widthControl.value);
+    const w = cm * 2;
+    const x = 150 - w / 2;
+    const count = cm > 65 ? 2 : 1;
+    const door = w / count;
+    let paths = '';
+    for (let i = 0; i < count; i++) {
+        const pos = i * door;
+        const handle = i === 0 ? door - 12 : pos + 12;
+        paths += '<rect x="'+(pos+2)+'" y="6" width="'+(door-4)+'" height="132" rx="2" fill="#46638b"/>'+
+            '<path d="M'+handle+' 20v26" stroke="#f4d18a" stroke-width="4" stroke-linecap="round"/>';
+    }
+    const group = document.getElementById('cabinet');
+    group.setAttribute('transform','translate('+x+' 46)');
+    group.innerHTML = '<g stroke="#c7ddf6" stroke-width="1.3" stroke-linejoin="round">'+
+        '<path fill="#213956" d="M5 130h'+(w-10)+'l50 -30v22l-50 30H5Z"/>'+
+        '<path fill="#304966" d="M'+w+' 0l54 -32v140l-54 32Z"/>'+
+        '<rect width="'+w+'" height="140" fill="#122843"/>'+paths+
+        '<path fill="#efd5a8" d="M-5 -3l55 -32h'+(w+10)+'l-55 32Z"/>'+
+        '<path fill="#b78c51" d="M-5 -3h'+(w+10)+'l55 -32v6l-55 32H-5Z"/>'+
+        '<path stroke="#f4d18a" d="M0 164v14m0 -7h'+w+'m0 -7v14"/></g>';
+    document.getElementById('measure').value = cm + ' cm';
+}
+widthControl.addEventListener('input', drawModule);
+drawModule();
+widthControl.closest('figure').hidden = false;
+function setupProjects() {
+    document.querySelectorAll('[data-project]').forEach(project => {
+        const url = proyectos[project.dataset.project].trim();
+        if (!/^https?:\/\//i.test(url)) return;
+        const link = document.createElement('a');
+        link.href = url;
+        link.rel = 'noopener noreferrer';
+        link.target = '_blank';
+        link.className = 'visit';
+        link.dataset.es = 'Ver proyecto ↗';
+        link.dataset.en = 'View project ↗';
+        project.append(link);
+    });
+}

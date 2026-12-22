@@ -3,42 +3,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio de Miguel Ángel Hidalgo Martínez, desarrollador de software y automatización especializado en producto digital, Flutter, datos y soluciones web.">
-    <title>Miguel Ángel Hidalgo Martínez | Portfolio</title>
+<meta name="description" content="Miguel Ángel Hidalgo Martínez, desarrollador full stack en Murcia. Software de gestión, diseño 3D de cocinas y docencia en programación.">
+    <title>Miguel Ángel Hidalgo Martínez | Full Stack Developer</title>
     <link rel="stylesheet" href="index.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    
+    
+    
+    
+<link rel="canonical" href="https://mahidalgo.com/">
+<meta property="og:title" content="Miguel Ángel Hidalgo Martínez · Full Stack Developer">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mahidalgo.com/">
+<meta property="og:image" content="https://mahidalgo.com/img/profile.jpg">
+<meta property="og:description" content="Software para fabricar y diseñar cocinas en 3D, desarrollo web y docencia en Murcia.">
+<meta name="theme-color" content="#16243f">
 </head>
 <body>
     <div class="page-shell">
         <nav class="navbar">
             <div class="nav-container">
-                <a href="#home" class="nav-brand" aria-label="Ir al inicio">
-                    <img src="img/profile.jpg" alt="Miguel Ángel Hidalgo" class="nav-avatar">
-                    <span class="nav-brand-copy">
-                        <strong>Miguel Á. Hidalgo</strong>
-                        <span data-es="Portfolio profesional" data-en="Professional portfolio">Portfolio profesional</span>
-                    </span>
-                </a>
+                <a href="#home" class="nav-brand" aria-label="Ir al inicio"><strong>Miguel Ángel Hidalgo<span>.</span></strong></a>
 
-                <ul class="nav-menu">
-                    <li><a href="#profile" class="nav-link" data-es="Perfil" data-en="Profile">Perfil</a></li>
-                    <li><a href="#experience" class="nav-link" data-es="Experiencia" data-en="Experience">Experiencia</a></li>
-                    <li><a href="#services" class="nav-link" data-es="Servicios" data-en="Services">Servicios</a></li>
-                    <li><a href="#projects" class="nav-link" data-es="Proyectos" data-en="Projects">Proyectos</a></li>
-                    <li><a href="#education" class="nav-link" data-es="Educación" data-en="Education">Educación</a></li>
-                    <li><a href="#volunteering" class="nav-link" data-es="Voluntariado" data-en="Volunteering">Voluntariado</a></li>
-                    <li><a href="#contact" class="nav-link" data-es="Contacto" data-en="Contact">Contacto</a></li>
-                    <li class="nav-mobile-only"><a href="examples/index.html" class="nav-link nav-mobile-sales-link" data-es="Clientes ★" data-en="Clients ★">Clientes ★</a></li>
+                <ul class="nav-menu" id="menu">
+<li>
+<a class="nav-link" href="#home" data-es="Inicio" data-en="Home">Inicio</a>
+</li>
+<li>
+<a class="nav-link" href="#experience" data-es="Experiencia" data-en="Experience">Experiencia</a>
+</li>
+<li>
+<a class="nav-link" href="#projects" data-es="Proyectos" data-en="Projects">Proyectos</a>
+</li>
+<li>
+<a class="nav-link" href="#skills" data-es="Tecnologías" data-en="Technologies">Tecnologías</a>
+</li>
+<li>
+<a class="nav-link" href="#education" data-es="Sobre mí" data-en="About me">Sobre mí</a>
+</li>
+<li>
+<a class="nav-link" href="#contact" data-es="Contacto" data-en="Contact">Contacto</a>
+</li>
                 </ul>
 
                 <div class="nav-actions">
-                    <a href="examples/index.html" class="nav-side-link nav-sales-link" data-es="Clientes ★" data-en="Clients ★">Clientes ★</a>
-                    <a href="https://cotidyfit.com" target="_blank" rel="noreferrer" class="nav-side-link">CotidyFit</a>
                     <button id="langToggle" class="lang-btn" type="button" aria-label="Cambiar idioma">EN</button>
-                    <button class="hamburger" type="button" aria-label="Abrir menú" aria-expanded="false">
+                    <button class="hamburger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu">
                         <span class="bar"></span>
                         <span class="bar"></span>
                         <span class="bar"></span>
@@ -50,176 +59,47 @@
         <main>
             <section id="home" class="hero">
                 <div class="container hero-grid">
-                    <div class="hero-copy reveal">
-                        <p class="hero-kicker" data-es="Portfolio profesional" data-en="Professional portfolio">Portfolio profesional</p>
-                        <h1 class="hero-title">
-                            <span data-es="Miguel Ángel Hidalgo Martínez" data-en="Miguel Ángel Hidalgo Martínez">Miguel Ángel Hidalgo Martínez</span>
-                        </h1>
-                        <p class="hero-role" data-es="DESARROLLADOR DE SOFTWARE & AUTOMATIZACIÓN" data-en="SOFTWARE & AUTOMATION DEVELOPER">DESARROLLADOR DE SOFTWARE & AUTOMATIZACIÓN</p>
-                        <p class="hero-description" data-es="Desarrollador orientado a producto con experiencia en Flutter, Firebase, automatización, análisis de datos y desarrollo web. He trabajado construyendo desde apps y sitios completos hasta pipelines con Airflow, procesos con IA y soluciones técnicas pensadas para operar de verdad." data-en="Product-oriented developer with experience in Flutter, Firebase, automation, data analysis, and web development. I work across the full range, from apps and websites to Airflow pipelines, AI-assisted processes, and technical systems built for real operations.">
-                            Desarrollador orientado a producto con experiencia en Flutter, Firebase, automatización, análisis de datos y desarrollo web. He trabajado construyendo desde apps y sitios completos hasta pipelines con Airflow, procesos con IA y soluciones técnicas pensadas para operar de verdad.
-                        </p>
+                    <div class="hero-copy">
 
+                        <p class="profession" data-es="Desarrollador full stack" data-en="Full Stack Developer">Desarrollador full stack</p>
+<h1 class="hero-title"><span>Miguel Ángel<br><em>Hidalgo Martínez</em></span></h1>
+
+<p class="hero-description" data-es="En ARMAKITCHEN S.L. desarrollo el software que se usa para diseñar cocinas en 3D y gestionar su fabricación. En Conectados.es enseño a programar." data-en="At ARMAKITCHEN S.L. I build software for designing kitchens in 3D and managing production. I also teach programming at Conectados.es.">En ARMAKITCHEN S.L. desarrollo el software que se usa para diseñar cocinas en 3D y gestionar su fabricación. En Conectados.es enseño a programar.</p>
                         <div class="hero-cta">
                             <a href="#projects" class="btn btn-primary" data-es="Ver proyectos" data-en="View projects">Ver proyectos</a>
-                            <a href="#contact" class="btn btn-secondary" data-es="Contactar" data-en="Get in touch">Contactar</a>
+<a class="btn btn-secondary" href="#experience" data-es="Ver experiencia" data-en="View experience">Ver experiencia</a>
                         </div>
 
                         <div class="hero-links">
                             <a href="https://github.com/MiguelAngelHidalgo03" target="_blank" rel="noreferrer">
-                                <i class="fab fa-github"></i>
+                                
                                 GitHub
                             </a>
                             <a href="https://www.linkedin.com/in/miguelangelhidalgomartinez/" target="_blank" rel="noreferrer">
-                                <i class="fab fa-linkedin"></i>
+                                
                                 LinkedIn
                             </a>
-                            <a href="https://cotidyfit.com" target="_blank" rel="noreferrer">
-                                <i class="fas fa-arrow-up-right-from-square"></i>
-                                CotidyFit
-                            </a>
-                        </div>
+                        
+</div>
                     </div>
 
-                    <div class="hero-visual reveal">
+                    <div class="hero-visual">
                         <div class="portrait-card">
-                            <img src="img/profile.jpg" alt="Retrato de Miguel Ángel Hidalgo" class="portrait-image">
+                            <img src="img/profile.jpg" alt="Retrato de Miguel Ángel Hidalgo" class="portrait-image" fetchpriority="high">
                         </div>
 
                         <div class="floating-note top-note">
-                            <span data-es="Base técnica" data-en="Technical base">Base técnica</span>
-                            <strong>Web, Flutter, Full Stack</strong>
-                        </div>
+<span data-es="Desarrollo" data-en="Development">Desarrollo</span>
+<strong data-es="Web, móvil y software industrial" data-en="Web, mobile and industrial software">Web, móvil y software industrial</strong>                        </div>
 
                         <div class="floating-note middle-note">
-                            <span data-es="Ubicación" data-en="Location">Ubicación</span>
-                            <strong data-es="Murcia, España" data-en="Murcia, Spain">Murcia, España</strong>
+                            <span data-es="Docencia" data-en="Teaching">Docencia</span>
+                            <strong data-es="Profesor de programación" data-en="Programming teacher">Profesor de programación</strong>
                         </div>
 
                         <div class="floating-note bottom-note">
-                            <span data-es="Proyecto actual" data-en="Current focus">Proyecto actual</span>
-                            <strong data-es="Liderando CotidyFit" data-en="Leading CotidyFit">Liderando CotidyFit</strong>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <section id="profile" class="profile section-block">
-                <div class="container">
-                    <div class="section-head reveal">
-                        <p class="section-kicker" data-es="Perfil" data-en="Profile">Perfil</p>
-                        <h2 class="section-title" data-es="Desarrollo de producto digital con una visión completa" data-en="I build digital products with an end-to-end mindset">Desarrollo de producto digital con una visión completa</h2>
-                        <p class="section-intro" data-es="Mi perfil combina desarrollo móvil y web, automatización, QA, diseño UI y una forma de trabajar muy orientada a resolver necesidades reales con claridad técnica." data-en="My profile combines mobile and web development, automation, QA, UI design, and a way of working focused on solving real needs with technical clarity.">
-                            Mi perfil combina desarrollo móvil y web, automatización, QA, diseño UI y una forma de trabajar muy orientada a resolver necesidades reales con claridad técnica.
-                        </p>
-                    </div>
-
-                    <div class="profile-grid">
-                        <article class="profile-panel reveal">
-                            <h3 data-es="Resumen profesional" data-en="Professional summary">Resumen profesional</h3>
-                            <p data-es="Soy desarrollador de software con experiencia en automatización, análisis de datos, desarrollo web y aplicaciones móviles con Flutter, trabajando con Python y Java en producto digital, backend y sistemas conectados a datos. Trabajo construyendo soluciones pensadas para funcionar de verdad, con foco en claridad técnica, experiencia de usuario y utilidad real." data-en="I am a software developer with experience in automation, data analysis, web development, and Flutter mobile applications, working with Python and Java across digital product work, backend systems, and data-connected solutions. I build solutions meant to work in real environments, with a strong focus on technical clarity, user experience, and practical value.">
-                                Soy desarrollador de software con experiencia en automatización, análisis de datos, desarrollo web y aplicaciones móviles con Flutter, trabajando con Python y Java en producto digital, backend y sistemas conectados a datos. Trabajo construyendo soluciones pensadas para funcionar de verdad, con foco en claridad técnica, experiencia de usuario y utilidad real.
-                            </p>
-                            <p data-es="Actualmente lidero CotidyFit como proyecto principal y también he trabajado en conciliación y automatización de procesos, pipelines con Apache Airflow, scraping, extracción y análisis de datos, pruebas unitarias en Java y flujos con IA aplicados a contextos reales de negocio." data-en="I currently lead CotidyFit as my main project, and I have also worked on process automation and reconciliation, Apache Airflow pipelines, scraping, data extraction and analysis, Java unit testing, and AI-assisted workflows applied to real business environments.">
-                                Actualmente lidero CotidyFit como proyecto principal y también he trabajado en conciliación y automatización de procesos, pipelines con Apache Airflow, scraping, extracción y análisis de datos, pruebas unitarias en Java y flujos con IA aplicados a contextos reales de negocio.
-                            </p>
-                            <div class="summary-pill-grid" aria-label="Resumen técnico destacado">
-                                <span class="summary-pill" data-es="Producto digital y ejecución real" data-en="Digital product and real execution">Producto digital y ejecución real</span>
-                                <span class="summary-pill" data-es="Flutter, Firebase y web" data-en="Flutter, Firebase, and web">Flutter, Firebase y web</span>
-                                <span class="summary-pill" data-es="Automatización, datos e IA" data-en="Automation, data, and AI">Automatización, datos e IA</span>
-                            </div>
-                        </article>
-
-                        <div class="signal-grid">
-                            <article class="signal-card reveal">
-                                <span class="signal-label" data-es="Foco actual" data-en="Current focus">Foco actual</span>
-                                <h3>Flutter + Firebase</h3>
-                                <p data-es="Apps multiplataforma con autenticación, datos en tiempo real, notificaciones y experiencia mobile-first." data-en="Cross-platform apps with authentication, real-time data, notifications, and a mobile-first experience.">
-                                    Apps multiplataforma con autenticación, datos en tiempo real, notificaciones y experiencia mobile-first.
-                                </p>
-                            </article>
-
-                            <article class="signal-card reveal">
-                                <span class="signal-label" data-es="Stack complementario" data-en="Complementary stack">Stack complementario</span>
-                                <h3 data-es="Web, backend y automatización" data-en="Web, backend and automation">Web, backend y automatización</h3>
-                                <p data-es="JavaScript, Python, Java, Webflow, APIs, scraping y automatización de flujos de trabajo." data-en="JavaScript, Python, Java, Webflow, APIs, scraping, and workflow automation.">
-                                    JavaScript, Python, Java, Webflow, APIs, scraping y automatización de flujos de trabajo.
-                                </p>
-                            </article>
-
-                            <article class="signal-card reveal">
-                                <span class="signal-label" data-es="Forma de trabajar" data-en="Working style">Forma de trabajar</span>
-                                <h3 data-es="Producto, detalle y claridad" data-en="Product, detail and clarity">Producto, detalle y claridad</h3>
-                                <p data-es="Priorizo soluciones mantenibles, una interfaz bien pensada y decisiones técnicas fáciles de defender." data-en="I prioritize maintainable solutions, thoughtful interfaces, and technical decisions that stand up to scrutiny.">
-                                    Priorizo soluciones mantenibles, una interfaz bien pensada y decisiones técnicas fáciles de defender.
-                                </p>
-                            </article>
-
-                            <article class="signal-card reveal">
-                                <span class="signal-label" data-es="Idiomas y contexto" data-en="Languages and context">Idiomas y contexto</span>
-                                <h3 data-es="Español nativo + Inglés B2" data-en="Native Spanish + B2 English">Español nativo + Inglés B2</h3>
-                                <p data-es="Trabajo bien en contextos técnicos, documentación y colaboración con equipos o clientes." data-en="Comfortable working across technical contexts, documentation, and collaboration with teams or clients.">
-                                    Trabajo bien en contextos técnicos, documentación y colaboración con equipos o clientes.
-                                </p>
-                            </article>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <section id="education" class="education section-block">
-                <div class="container">
-                    <div class="section-head reveal">
-                        <p class="section-kicker" data-es="Educación" data-en="Education">Educación</p>
-                        <h2 class="section-title" data-es="Base académica y aprendizaje continuo" data-en="Academic foundation and continuous learning">Base académica y aprendizaje continuo</h2>
-                    </div>
-
-                    <div class="education-grid">
-                        <article class="education-card reveal">
-                            <span class="education-tag" data-es="Titulacion principal" data-en="Main qualification">Titulacion principal</span>
-                            <h3 data-es="Grado Superior en Desarrollo de Aplicaciones Web" data-en="Higher Degree in Web Application Development">Grado Superior en Desarrollo de Aplicaciones Web</h3>
-                            <p class="education-date">2023 - 2025</p>
-                            <p class="education-place" data-es="I.E.S. José Planes, Murcia" data-en="I.E.S. José Planes, Murcia">I.E.S. José Planes, Murcia</p>
-                            <p data-es="Formación completa en frontend, backend, bases de datos, despliegue y metodologías de trabajo aplicadas a producto digital. Nota media: 9.2/10." data-en="Complete training in frontend, backend, databases, deployment, and working methodologies applied to digital product development. GPA: 9.2/10.">
-                                Formación completa en frontend, backend, bases de datos, despliegue y metodologías de trabajo aplicadas a producto digital. Nota media: 9.2/10.
-                            </p>
-                        </article>
-
-                        <article class="education-card reveal">
-                            <span class="education-tag" data-es="Especialización técnica" data-en="Technical specialization">Especialización técnica</span>
-                            <h3 data-es="<a href='https://www.coursera.org/specializations/machine-learning-introduction' target='_blank' rel='noreferrer'>Inteligencia artificial: Especialización en Machine Learning</a> (<a href='https://www.coursera.org/account/accomplishments/specialization/X2A0UR3E3S4K' target='_blank' rel='noreferrer'>Certificado</a>) por <a href='https://www.linkedin.com/in/andrewyng' target='_blank' rel='noreferrer'>Andrew NG</a>." data-en="<a href='https://www.coursera.org/specializations/machine-learning-introduction' target='_blank' rel='noreferrer'>Artificial Intelligence: Machine Learning Specialization</a> (<a href='https://www.coursera.org/account/accomplishments/specialization/X2A0UR3E3S4K' target='_blank' rel='noreferrer'>Certificate</a>) by <a href='https://www.linkedin.com/in/andrewyng' target='_blank' rel='noreferrer'>Andrew NG</a>."><a href="https://www.coursera.org/specializations/machine-learning-introduction" target="_blank" rel="noreferrer">Inteligencia artificial: Especialización en Machine Learning</a> (<a href="https://www.coursera.org/account/accomplishments/specialization/X2A0UR3E3S4K" target="_blank" rel="noreferrer">Certificado</a>) por <a href="https://www.linkedin.com/in/andrewyng" target="_blank" rel="noreferrer">Andrew NG</a>.</h3>
-                            <p class="education-date" data-es="Ago. 2025 - Sep. 2025" data-en="Aug. 2025 - Sep. 2025">Ago. 2025 - Sep. 2025</p>
-                            <p class="education-place"><a href="https://www.coursera.org/" target="_blank" rel="noreferrer" data-es="Coursera" data-en="Coursera">Coursera</a></p>
-                            <div class="education-rich" data-es="<ul><li>Cursos: <a href='https://www.coursera.org/learn/machine-learning?specialization=machine-learning-introduction' target='_blank' rel='noreferrer'><strong>Supervised ML</strong></a>; <a href='https://www.coursera.org/learn/advanced-learning-algorithms?specialization=machine-learning-introduction' target='_blank' rel='noreferrer'><strong>Advanced Learning Algorithms</strong></a>; y <a href='https://www.coursera.org/learn/unsupervised-learning-recommenders-reinforcement-learning?specialization=machine-learning-introduction' target='_blank' rel='noreferrer'><strong>Unsupervised Learning, Recommenders, Reinforcement Learning</strong></a>.</li></ul>" data-en="<ul><li>Courses: <a href='https://www.coursera.org/learn/machine-learning?specialization=machine-learning-introduction' target='_blank' rel='noreferrer'><strong>Supervised ML</strong></a>; <a href='https://www.coursera.org/learn/advanced-learning-algorithms?specialization=machine-learning-introduction' target='_blank' rel='noreferrer'><strong>Advanced Learning Algorithms</strong></a>; and <a href='https://www.coursera.org/learn/unsupervised-learning-recommenders-reinforcement-learning?specialization=machine-learning-introduction' target='_blank' rel='noreferrer'><strong>Unsupervised Learning, Recommenders, Reinforcement Learning</strong></a>.</li></ul>">
-                                <ul>
-                                    <li>Cursos: <a href="https://www.coursera.org/learn/machine-learning?specialization=machine-learning-introduction" target="_blank" rel="noreferrer"><strong>Supervised ML</strong></a>; <a href="https://www.coursera.org/learn/advanced-learning-algorithms?specialization=machine-learning-introduction" target="_blank" rel="noreferrer"><strong>Advanced Learning Algorithms</strong></a>; y <a href="https://www.coursera.org/learn/unsupervised-learning-recommenders-reinforcement-learning?specialization=machine-learning-introduction" target="_blank" rel="noreferrer"><strong>Unsupervised Learning, Recommenders, Reinforcement Learning</strong></a>.</li>
-                                </ul>
-                            </div>
-                        </article>
-
-                        <article class="education-card reveal">
-                            <span class="education-tag" data-es="Idioma" data-en="Language">Idioma</span>
-                            <h3 data-es="B2 Inglés Oxford Indálica" data-en="B2 English Oxford Indálica">B2 Inglés Oxford Indálica</h3>
-                            <p class="education-date">2022</p>
-                            <p class="education-place" data-es="Oxford Indálica, Almería" data-en="Oxford Indálica, Almería">Oxford Indálica, Almería</p>
-                            <p data-es="Certificación de inglés que refuerza mi capacidad para trabajar con documentación técnica y entornos internacionales." data-en="English certification that strengthens my ability to work with technical documentation and international environments.">
-                                Certificación de inglés que refuerza mi capacidad para trabajar con documentación técnica y entornos internacionales.
-                            </p>
-                        </article>
-
-                        <article class="education-card reveal">
-                            <span class="education-tag" data-es="Cursos complementarios" data-en="Supplementary courses">Cursos complementarios</span>
-                            <h3 data-es="LLM Mayhem y Power BI Performance" data-en="LLM Mayhem and Power BI Performance">LLM Mayhem y Power BI Performance</h3>
-                            <p class="education-date">Julio 2025</p>
-                            <p class="education-place" data-es="Cork, Irlanda" data-en="Cork, Ireland">Cork, Irlanda</p>
-                            <div class="education-rich" data-es="<ul><li><a href='https://www.meetup.com/corksec/events/303031692/?utm_medium=referral&utm_campaign=share-btn_savedevents_share_modal&utm_source=link&utm_version=v2' target='_blank' rel='noreferrer'><strong>LLM Mayhem: Red Teaming LLMs</strong></a> · Jim Simpson (SANS). Formación centrada en identificar vulnerabilidades en sistemas de IA y reforzar la seguridad de aplicaciones con LLM.</li><li><a href='https://www.meetup.com/d-c_powerbi/events/308629120/?eventOrigin=your_events' target='_blank' rel='noreferrer'><strong>Power BI Performance: Building Efficient Data Models</strong></a> · Peter van den Bos. Formación orientada a optimizar dashboards, simplificar DAX y mejorar el modelado de datos.</li></ul>" data-en="<ul><li><a href='https://www.meetup.com/corksec/events/303031692/?utm_medium=referral&utm_campaign=share-btn_savedevents_share_modal&utm_source=link&utm_version=v2' target='_blank' rel='noreferrer'><strong>LLM Mayhem: Red Teaming LLMs</strong></a> · Jim Simpson (SANS). Training focused on identifying vulnerabilities in AI systems and improving the security of LLM-powered applications.</li><li><a href='https://www.meetup.com/d-c_powerbi/events/308629120/?eventOrigin=your_events' target='_blank' rel='noreferrer'><strong>Power BI Performance: Building Efficient Data Models</strong></a> · Peter van den Bos. Training focused on optimizing dashboards, simplifying DAX, and improving data modeling.</li></ul>">
-                                <ul>
-                                    <li><a href="https://www.meetup.com/corksec/events/303031692/?utm_medium=referral&utm_campaign=share-btn_savedevents_share_modal&utm_source=link&utm_version=v2" target="_blank" rel="noreferrer"><strong>LLM Mayhem: Red Teaming LLMs</strong></a> · Jim Simpson (SANS). Formación centrada en identificar vulnerabilidades en sistemas de IA y reforzar la seguridad de aplicaciones con LLM.</li>
-                                    <li><a href="https://www.meetup.com/d-c_powerbi/events/308629120/?eventOrigin=your_events" target="_blank" rel="noreferrer"><strong>Power BI Performance: Building Efficient Data Models</strong></a> · Peter van den Bos. Formación orientada a optimizar dashboards, simplificar DAX y mejorar el modelado de datos.</li>
-                                </ul>
-                            </div>
-                        </article>
-
+<span data-es="Ubicación" data-en="Location">Ubicación</span>
+<strong data-es="Murcia, España" data-en="Murcia, Spain">Murcia, España</strong>                        </div>
                     </div>
                 </div>
             </section>
@@ -227,17 +107,39 @@
             <section id="experience" class="experience section-block">
                 <div class="container">
                     <div class="section-head reveal">
-                        <p class="section-kicker" data-es="Experiencia" data-en="Experience">Experiencia</p>
-                        <h2 class="section-title" data-es="Experiencia profesional y contexto real de trabajo" data-en="Professional experience in real operating environments">Experiencia profesional y contexto real de trabajo</h2>
+                        
+<h2 class="section-title" data-es="Trayectoria profesional" data-en="Professional experience">Trayectoria profesional</h2>
                     </div>
 
                     <div class="experience-grid">
                         <article class="experience-card reveal featured-experience">
+<div class="experience-topline">
+<strong class="experience-company-type">ARMAKITCHEN S.L.</strong><span class="experience-date" data-es="Junio 2026 – Actualidad" data-en="June 2026 – Present">Junio 2026 – Actualidad</span>
+</div>
+<h3 data-es="Desarrollador full stack" data-en="Full Stack Developer">Desarrollador full stack</h3>
+<p class="job-copy" data-es="Como único desarrollador de los dos ERP y del configurador 3D, diseñé la arquitectura y programé las interfaces, el backend y las bases de datos. Mantengo los tres sistemas y añado funciones según las necesidades de fábrica y del equipo comercial." data-en="As the sole developer of both ERP systems and the 3D configurator, I designed the architecture and built the interfaces, backend and databases. I maintain all three systems and add features as production and sales needs evolve.">Como único desarrollador de los dos ERP y del configurador 3D, diseñé la arquitectura y programé las interfaces, el backend y las bases de datos. Mantengo los tres sistemas y añado funciones según las necesidades de fábrica y del equipo comercial.</p>
+<a class="jump" href="#projects" data-es="Explorar los tres sistemas ↓" data-en="Explore the three systems ↓">Explorar los tres sistemas ↓</a></article>
+                        <article class="experience-card reveal current">
+<div class="experience-topline">
+<strong class="experience-company-type">Conectados.es</strong><span class="experience-date" data-es="Febrero 2026 – Actualidad" data-en="February 2026 – Present">Febrero 2026 – Actualidad</span>
+</div>
+<h3 data-es="Profesor de programación" data-en="Programming teacher">Profesor de programación</h3>
+<p class="job-copy" data-es="Enseño a estudiantes de 10 a 14 años a crear sus primeras páginas web con HTML, CSS y JavaScript." data-en="I teach students aged 10 to 14 how to build their first websites with HTML, CSS and JavaScript.">Enseño a estudiantes de 10 a 14 años a crear sus primeras páginas web con HTML, CSS y JavaScript.</p>
+</article>
+                        <article class="experience-card reveal current">
+<div class="experience-topline">
+<strong class="experience-company-type">Tractolumbreras</strong><span class="experience-date" data-es="Junio 2021 – Actualidad" data-en="June 2021 – Present">Junio 2021 – Actualidad</span>
+</div>
+<h3 data-es="Web, soporte IT y marketing digital" data-en="Web, IT support and digital marketing">Web, soporte IT y marketing digital</h3>
+<p class="job-copy" data-es="Colaboro con la empresa familiar en el mantenimiento de la web y el marketing digital. Configuro equipos y resuelvo incidencias informáticas." data-en="I help our family business maintain its website and manage digital marketing. I also set up computers and troubleshoot IT issues.">Colaboro con la empresa familiar en el mantenimiento de la web y el marketing digital. Configuro equipos y resuelvo incidencias informáticas.</p>
+</article>
+<details class="past"><summary><span data-es="Experiencia anterior · 2025" data-en="Previous experience · 2025">Experiencia anterior · 2025</span>
+</summary><div class="experience-grid">                        <article class="experience-card reveal featured-experience">
                             <div class="experience-topline">
                                 <span class="experience-company-type" data-es="Datos, IA y automatización" data-en="Data, AI, and automation">Datos, IA y automatización</span>
                                 <span class="experience-date" data-es="Octubre 2025 - Noviembre 2025" data-en="October 2025 - November 2025">Octubre 2025 - Noviembre 2025</span>
                             </div>
-                            <h3 data-es="Automation Developer & Data Analyst" data-en="Automation Developer & Data Analyst">Automation Developer & Data Analyst</h3>
+                            <h3 data-es="Automation Developer &amp; Data Analyst" data-en="Automation Developer &amp; Data Analyst">Automation Developer &amp; Data Analyst</h3>
                             <a href="https://maibound.com" target="_blank" rel="noreferrer" class="experience-company-link">Maibound</a>
                             <p class="experience-inline" data-es="Proyecto de corta duración" data-en="Short-term project">Proyecto de corta duración</p>
                             <ul class="experience-list">
@@ -277,303 +179,148 @@
                                 <li data-es="Seleccionado entre 3 de aproximadamente 30 alumnos para completar una práctica internacional de 3 meses dentro del programa Erasmus+." data-en="Selected as 1 of only about 3 out of 30 students to complete a 3-month international internship under the Erasmus+ program.">Seleccionado entre 3 de aproximadamente 30 alumnos para completar una práctica internacional de 3 meses dentro del programa Erasmus+.</li>
                             </ul>
                         </article>
-
-                        <article class="experience-card reveal">
-                            <div class="experience-topline">
-                                <span class="experience-company-type" data-es="IT y soporte" data-en="IT and support">IT y soporte</span>
-                                <span class="experience-date" data-es="Junio 2021 - Presente" data-en="June 2021 - Present">Junio 2021 - Presente</span>
-                            </div>
-                            <h3 data-es="Técnico IT" data-en="IT Technician">Técnico IT</h3>
-                            <a href="https://www.tractolumbreras.com" target="_blank" rel="noreferrer" class="experience-company-link">TRACTOLUMBRERAS S.L.</a>
-                            <ul class="experience-list">
-                                    <li data-es="Mantenimiento y actualización del sitio web de empresa y del perfil de Google Business." data-en="Maintained and updated the company website and Google Business profile.">Mantenimiento y actualización del sitio web de empresa y del perfil de Google Business.</li>
-                                    <li data-es="Instalación, actualización y configuración de software de diagnóstico para maquinaria agrícola." data-en="Installed, updated, and configured diagnostic software for agricultural machinery.">Instalación, actualización y configuración de software de diagnóstico para maquinaria agrícola.</li>
-                                    <li data-es="Resolución de incidencias de software, mantenimiento de equipos y soporte técnico interno." data-en="Resolved software issues, maintained equipment, and provided internal technical support.">Resolución de incidencias de software, mantenimiento de equipos y soporte técnico interno.</li>
-                                    <li data-es="Preparación de nuevos equipos y apoyo al equipo en la adopción de nuevas herramientas." data-en="Set up new office computers and supported the team in adopting new tools.">Preparación de nuevos equipos y apoyo al equipo en la adopción de nuevas herramientas.</li>
-                            </ul>
-                        </article>
-
-                        <article class="experience-card reveal">
-                            <div class="experience-topline">
-                                <span class="experience-company-type" data-es="Atención al cliente" data-en="Customer-facing work">Atención al cliente</span>
-                                <span class="experience-date" data-es="Septiembre 2023 - Septiembre 2025" data-en="September 2023 - September 2025">Septiembre 2023 - Septiembre 2025</span>
-                            </div>
-                            <h3 data-es="Camarero (Part-time)" data-en="Waiter (Part-time)">Camarero (Part-time)</h3>
-                            <div class="experience-inline experience-inline-links" data-es="<a href='https://www.google.com/search?client=opera-gx&hs=WMi&sca_esv=1e6a950761a072a4&sxsrf=AE3TifPoF-KJfABD2PoNcEAuADhBfMAtyw:1757344260402&kgmid=/g/11b6ht4vr5&q=Refugio+Pub&shndl=30&shem=lcuae,lsptbl1,uaasie,shrtsdl&source=sh/x/loc/uni/m1/1&kgs=ec827258fcdd5189&utm_source=lcuae,lsptbl1,uaasie,shrtsdl,sh/x/loc/uni/m1/1' target='_blank' rel='noreferrer'>Café Pub Refugio</a><span class='inline-separator'>·</span><a href='https://share.google/wOMpeVXfcg0sbZ9Ix' target='_blank' rel='noreferrer'>La Noria Bar</a><span class='inline-separator'>·</span><a href='https://www.hoteljardinesdelasanta.com/es/eventos' target='_blank' rel='noreferrer'>La Santa</a>" data-en="<a href='https://www.google.com/search?client=opera-gx&hs=WMi&sca_esv=1e6a950761a072a4&sxsrf=AE3TifPoF-KJfABD2PoNcEAuADhBfMAtyw:1757344260402&kgmid=/g/11b6ht4vr5&q=Refugio+Pub&shndl=30&shem=lcuae,lsptbl1,uaasie,shrtsdl&source=sh/x/loc/uni/m1/1&kgs=ec827258fcdd5189&utm_source=lcuae,lsptbl1,uaasie,shrtsdl,sh/x/loc/uni/m1/1' target='_blank' rel='noreferrer'>Café Pub Refugio</a><span class='inline-separator'>·</span><a href='https://share.google/wOMpeVXfcg0sbZ9Ix' target='_blank' rel='noreferrer'>La Noria Bar</a><span class='inline-separator'>·</span><a href='https://www.hoteljardinesdelasanta.com/es/eventos' target='_blank' rel='noreferrer'>La Santa</a>">
-                                <a href="https://www.google.com/search?client=opera-gx&hs=WMi&sca_esv=1e6a950761a072a4&sxsrf=AE3TifPoF-KJfABD2PoNcEAuADhBfMAtyw:1757344260402&kgmid=/g/11b6ht4vr5&q=Refugio+Pub&shndl=30&shem=lcuae,lsptbl1,uaasie,shrtsdl&source=sh/x/loc/uni/m1/1&kgs=ec827258fcdd5189&utm_source=lcuae,lsptbl1,uaasie,shrtsdl,sh/x/loc/uni/m1/1" target="_blank" rel="noreferrer">Café Pub Refugio</a><span class="inline-separator">·</span><a href="https://share.google/wOMpeVXfcg0sbZ9Ix" target="_blank" rel="noreferrer">La Noria Bar</a><span class="inline-separator">·</span><a href="https://www.hoteljardinesdelasanta.com/es/eventos" target="_blank" rel="noreferrer">La Santa</a>
-                            </div>
-                            <ul class="experience-list">
-                                <li data-es="Trabajo parcial en Café Pub Refugio y La Noria Bar, además de colaboraciones puntuales en bodas y eventos en La Santa." data-en="Part-time work at Café Pub Refugio and La Noria Bar, plus occasional shifts at weddings and events at La Santa.">Trabajo parcial en Café Pub Refugio y La Noria Bar, además de colaboraciones puntuales en bodas y eventos en La Santa.</li>
-                                <li data-es="Mejora de comunicación, trato con cliente y resolución de incidencias con calma y criterio." data-en="Strengthened communication, customer service, and calm issue resolution.">Mejora de comunicación, trato con cliente y resolución de incidencias con calma y criterio.</li>
-                                <li data-es="Trabajo bajo presión, coordinación con equipo y gestión operativa en servicio." data-en="Worked under pressure with strong team coordination and operational execution.">Trabajo bajo presión, coordinación con equipo y gestión operativa en servicio.</li>
-                            </ul>
-                        </article>
-                    </div>
-                </div>
-            </section>
-
+</div></details>
+</div>
+</div></section>
             <section id="projects" class="projects section-block">
                 <div class="container">
                     <div class="section-head reveal">
-                        <p class="section-kicker" data-es="Proyectos" data-en="Projects">Proyectos</p>
-                        <h2 class="section-title" data-es="Proyectos destacados con foco real en producto" data-en="Featured projects with real product focus">Proyectos destacados con foco real en producto</h2>
-                    </div>
+                        
+<h2 class="section-title" data-es="Proyectos realizados para ARMAKITCHEN S.L." data-en="Projects for ARMAKITCHEN S.L.">Proyectos realizados para ARMAKITCHEN S.L.</h2>
+</div>
 
-                    <article class="project-spotlight reveal">
-                        <div class="spotlight-media">
-                            <img src="img/Logo sin lema.jpg" alt="Marca CotidyFit" class="spotlight-image">
-                        </div>
-
-                        <div class="spotlight-copy">
-                            <p class="spotlight-kicker" data-es="Proyecto principal" data-en="Lead project">Proyecto principal</p>
-                            <h3>CotidyFit</h3>
-                            <p class="spotlight-description" data-es="CotidyFit es un producto digital de fitness y constancia diaria construido con Flutter y Firebase. Une entrenamiento, hábitos, progreso, nutrición, recordatorios y comunidad dentro de una misma experiencia." data-en="CotidyFit is a digital fitness and daily consistency product built with Flutter and Firebase. It brings together training, habits, progress, nutrition, reminders, and community in a single experience.">
-                                CotidyFit es un producto digital de fitness y constancia diaria construido con Flutter y Firebase. Une entrenamiento, hábitos, progreso, nutrición, recordatorios y comunidad dentro de una misma experiencia.
-                            </p>
-                            <p class="spotlight-description" data-es="Lidero el proyecto de extremo a extremo: producto, diseño, branding, web oficial, app Flutter, integración con Firebase, paneles de administración, flujos legales y presencia en redes." data-en="I lead the project end to end: product, design, branding, official website, Flutter app, Firebase integration, admin surfaces, legal flows, and social presence.">
-                                Lidero el proyecto de extremo a extremo: producto, diseño, branding, web oficial, app Flutter, integración con Firebase, paneles de administración, flujos legales y presencia en redes.
-                            </p>
-
-                            <div class="project-tech">
-                                <span>Dart</span>
-                                <span>Flutter</span>
-                                <span>Firebase Auth</span>
-                                <span>Cloud Firestore</span>
-                                <span>Cloud Functions</span>
-                                <span>Notifications</span>
-                                <span>Offline Sync</span>
-                                <span>Admin Panel</span>
-                            </div>
-
-                            <ul class="spotlight-points">
-                                <li data-es="Seguimiento diario, métricas y paneles de progreso." data-en="Daily tracking, metrics, and progress dashboards.">Seguimiento diario, métricas y paneles de progreso.</li>
-                                <li data-es="Rachas personalizadas, objetivos, logros y experiencia centrada en constancia." data-en="Personalized streaks, goals, achievements, and a consistency-first experience.">Rachas personalizadas, objetivos, logros y experiencia centrada en constancia.</li>
-                                <li data-es="Recordatorios locales, soporte de tareas y flujo mobile-first en español." data-en="Local reminders, task support, and a Spanish-first mobile experience.">Recordatorios locales, soporte de tareas y flujo mobile-first en español.</li>
-                                <li data-es="Arquitectura con sincronización offline, restauración de sesión y contenido dinámico." data-en="Architecture with offline sync, session restore, and dynamic content.">Arquitectura con sincronización offline, restauración de sesión y contenido dinámico.</li>
-                                <li data-es="Ecosistema público con web oficial y canales activos de marca." data-en="Public ecosystem with an official site and active brand channels.">Ecosistema público con web oficial y canales activos de marca.</li>
-                            </ul>
-
-                            <div class="spotlight-links">
-                                <a href="https://cotidyfit.com" target="_blank" rel="noreferrer" class="pill-link">Web oficial</a>
-                                <a href="https://www.linkedin.com/company/cotidyfit" target="_blank" rel="noreferrer" class="pill-link">LinkedIn</a>
-                                <a href="https://www.instagram.com/cotidyfit/" target="_blank" rel="noreferrer" class="pill-link">Instagram</a>
-                                <a href="https://www.youtube.com/channel/UCDqiJDY9mbyR-KXjl0esgXg" target="_blank" rel="noreferrer" class="pill-link">YouTube</a>
-                                <a href="https://www.tiktok.com/@cotidyfit?lang=es-419" target="_blank" rel="noreferrer" class="pill-link">TikTok</a>
-                            </div>
-                        </div>
-                    </article>
-
-                    <div class="projects-grid single-secondary">
-                        <article class="project-card reveal">
-                            <div class="project-image-frame">
-                                <img src="img/1pa1.png" alt="Proyecto 1pa1" class="project-image">
-                            </div>
-                            <div class="project-card-body">
-                                <div class="project-card-top">
-                                    <h3>1pa1</h3>
-                                    <div class="project-card-links">
-                                        <a href="https://www.1pa1.xyz/" target="_blank" rel="noreferrer" aria-label="Abrir 1pa1"><i class="fas fa-arrow-up-right-from-square"></i></a>
-                                        <a href="https://github.com/MiguelAngelHidalgo03/My-Card-Game" target="_blank" rel="noreferrer" aria-label="Abrir repositorio de 1pa1"><i class="fab fa-github"></i></a>
-                                    </div>
-                                </div>
-                                <p data-es="Juego de cartas online inspirado en UNO, con planteamiento competitivo y enfoque en experiencia multijugador en tiempo real." data-en="Online card game inspired by UNO, with a competitive structure and a real-time multiplayer experience.">
-                                    Juego de cartas online inspirado en UNO, con planteamiento competitivo y enfoque en experiencia multijugador en tiempo real.
-                                </p>
-                                <div class="project-tech compact-tech">
-                                    <span>React</span>
-                                    <span>Node.js</span>
-                                    <span>Socket.io</span>
-                                    <span>PostgreSQL</span>
-                                </div>
-                            </div>
-                        </article>
-                    </div>
-                </div>
-            </section>
-
-            <section id="services" class="services section-block">
-                <div class="container">
-                    <div class="section-head reveal">
-                        <p class="section-kicker" data-es="Servicios" data-en="Services">Servicios</p>
-                        <h2 class="section-title" data-es="Servicios alineados con mi perfil profesional" data-en="Services aligned with my professional profile">Servicios alineados con mi perfil profesional</h2>
-                    </div>
-
-                    <div class="services-grid">
-                        <article class="service-card reveal">
-                            <div class="service-icon"><i class="fas fa-mobile-screen-button"></i></div>
-                            <h3 data-es="Apps con Flutter" data-en="Flutter app development">Apps con Flutter</h3>
-                            <p data-es="Desarrollo de aplicaciones multiplataforma con foco en experiencia de usuario, estructura mantenible e integraciones reales." data-en="Cross-platform app development focused on user experience, maintainable structure, and real integrations.">
-                                Desarrollo de aplicaciones multiplataforma con foco en experiencia de usuario, estructura mantenible e integraciones reales.
-                            </p>
-                        </article>
-
-                        <article class="service-card reveal">
-                            <div class="service-icon"><i class="fas fa-laptop-code"></i></div>
-                            <h3 data-es="Webs y producto digital" data-en="Websites and digital product">Webs y producto digital</h3>
-                            <p data-es="Landing pages, webs corporativas y superficies web conectadas a necesidades comerciales, formularios, paneles y analítica." data-en="Landing pages, corporate sites, and web surfaces connected to commercial needs, forms, admin panels, and analytics.">
-                                Landing pages, webs corporativas y superficies web conectadas a necesidades comerciales, formularios, paneles y analítica.
-                            </p>
-                        </article>
-
-                        <article class="service-card reveal">
-                            <div class="service-icon"><i class="fas fa-gears"></i></div>
-                            <h3 data-es="Automatización y flujos" data-en="Automation and workflow systems">Automatización y flujos</h3>
-                            <p data-es="Scripts, scraping, procesos automatizados y soluciones técnicas que reduzcan trabajo repetitivo y mejoren operación." data-en="Scripts, scraping, automated processes, and technical solutions that reduce repetitive work and improve operations.">
-                                Scripts, scraping, procesos automatizados y soluciones técnicas que reduzcan trabajo repetitivo y mejoren operación.
-                            </p>
-                        </article>
-
-                        <article class="service-card reveal">
-                            <div class="service-icon"><i class="fas fa-diagram-project"></i></div>
-                            <h3 data-es="Firebase, QA y lanzamiento" data-en="Firebase, QA, and launch support">Firebase, QA y lanzamiento</h3>
-                            <p data-es="Auth, Firestore, Functions, notificaciones, control de calidad, pruebas y preparación técnica de un producto para salir bien." data-en="Auth, Firestore, Functions, notifications, quality control, testing, and technical preparation to launch a product properly.">
-                                Auth, Firestore, Functions, notificaciones, control de calidad, pruebas y preparación técnica de un producto para salir bien.
-                            </p>
-                        </article>
-                    </div>
-                </div>
-            </section>
-
+<div class="work">
+<article class="reveal"><div>
+<h3 data-es="Configurador de cocinas en 3D" data-en="3D kitchen configurator">Configurador de cocinas en 3D</h3>
+<p data-es="Al cambiar las medidas de un módulo, el editor recalcula su geometría. Permite comprobar la distribución en 2D y 3D y detectar cuándo dos muebles ocupan el mismo espacio." data-en="When a cabinet is resized, the editor recalculates its geometry. Users can check the layout in 2D and 3D and spot overlapping cabinets.">Al cambiar las medidas de un módulo, el editor recalcula su geometría. Permite comprobar la distribución en 2D y 3D y detectar cuándo dos muebles ocupan el mismo espacio.</p>
+<strong>Three.js · WebGL</strong><details class="deep"><summary><span data-es="Detalles técnicos" data-en="Technical details">Detalles técnicos</span></summary><p data-es="Programé un motor que genera cada mueble a partir de medidas y reglas de catálogo. También trabajo en la generación de encimeras y zócalos y en la visualización inmersiva con WebXR." data-en="I built an engine that generates cabinets from dimensions and catalogue rules. I also work on automatic countertop and plinth generation and immersive previews with WebXR.">Programé un motor que genera cada mueble a partir de medidas y reglas de catálogo. También trabajo en la generación de encimeras y zócalos y en la visualización inmersiva con WebXR.</p></details>
+</div>
+<figure class="model" hidden><svg viewBox="0 0 360 245" aria-hidden="true"><g id="cabinet"></g></svg><figcaption><label for="width" data-es="Ejemplo interactivo · Ancho" data-en="Interactive example · Width">Ejemplo interactivo · Ancho</label><output for="width" id="measure">80 cm</output></figcaption><input id="width" type="range" min="40" max="120" step="5" value="80"></figure></article>
+<article class="reveal"><h3 data-es="ERP de fábrica" data-en="Factory ERP">ERP de fábrica</h3>
+<p data-es="Varios operarios pueden contar artículos a la vez desde sus tabletas. El sistema sincroniza los recuentos en tiempo real para que el equipo pueda validar el inventario." data-en="Operators can count items simultaneously on tablets. The system syncs their counts in real time so the team can verify stock levels.">Varios operarios pueden contar artículos a la vez desde sus tabletas. El sistema sincroniza los recuentos en tiempo real para que el equipo pueda validar el inventario.</p>
+<details class="deep"><summary><span data-es="Detalles técnicos" data-en="Technical details">Detalles técnicos</span></summary><p data-es="Diseñé controles táctiles para los operarios y un editor visual de informes que combina consultas SQL, tablas, imágenes y códigos QR." data-en="I designed touch controls for operators and a visual report editor that combines SQL queries, tables, images and QR codes.">Diseñé controles táctiles para los operarios y un editor visual de informes que combina consultas SQL, tablas, imágenes y códigos QR.</p></details></article>
+<article class="reveal"><h3 data-es="ERP de clientes" data-en="Customer ERP">ERP de clientes</h3>
+<p data-es="Clientes y comerciales pueden guardar proyectos y recuperarlos para seguir trabajando en el configurador 3D. Cada perfil tiene sus propios permisos de acceso." data-en="Customers and sales staff can save projects and reopen them in the 3D configurator. Each profile has its own access permissions.">Clientes y comerciales pueden guardar proyectos y recuperarlos para seguir trabajando en el configurador 3D. Cada perfil tiene sus propios permisos de acceso.</p>
+<details class="deep"><summary><span data-es="Detalles técnicos" data-en="Technical details">Detalles técnicos</span></summary><p data-es="Integré la gestión de proyectos con el editor 3D y desarrollé controles de acceso por perfil y dispositivo, junto con la distribución de versiones por cliente." data-en="I integrated project storage with the 3D editor and built role and device access controls together with per-customer version management.">Integré la gestión de proyectos con el editor 3D y desarrollé controles de acceso por perfil y dispositivo, junto con la distribución de versiones por cliente.</p></details></article>
+</div>
+<h3 class="subhead" data-es="Aplicaciones a medida para la empresa" data-en="Custom business applications">Aplicaciones a medida para la empresa</h3>
+<div class="catalog custom">
+<article><h4 data-es="Carga de maquinaria" data-en="Machine file transfer">Carga de maquinaria</h4>
+<p data-es="Clasifico y envío archivos de fabricación a cada máquina mediante colas que permiten reanudar las transferencias interrumpidas." data-en="I route manufacturing files to machines using queues that can resume interrupted transfers.">Clasifico y envío archivos de fabricación a cada máquina mediante colas que permiten reanudar las transferencias interrumpidas.</p>
+<small>Windows Server · IIS</small></article><article><h4 data-es="Lectores de códigos" data-en="Barcode readers">Lectores de códigos</h4>
+<p data-es="Conecto lectores de códigos de barras y QR con la maquinaria y proceso las lecturas en orden de llegada." data-en="I connect barcode and QR readers to machinery and process scans in the order received.">Conecto lectores de códigos de barras y QR con la maquinaria y proceso las lecturas en orden de llegada.</p>
+<small>C# · .NET</small></article><article><h4 data-es="Acceso desde Windows" data-en="Windows launchers">Acceso desde Windows</h4>
+<p data-es="Desarrollo aplicaciones de escritorio para abrir los ERP y gestionar el acceso desde dispositivos autorizados." data-en="I build desktop launchers that open the ERP systems and manage access from authorised devices.">Desarrollo aplicaciones de escritorio para abrir los ERP y gestionar el acceso desde dispositivos autorizados.</p>
+<small>Rust · WebView2</small></article>
+</div>
+<h3 class="subhead" data-es="Proyectos realizados para clientes" data-en="Client projects">Proyectos realizados para clientes</h3>
+<div class="clients">
+<article data-project="anvinez"><div class="project-art"><img src="img/anvinez.svg" alt="" loading="lazy"></div>
+<h4 data-es="ANVINEZ" data-en="ANVINEZ">ANVINEZ</h4>
+<p data-es="Galería de arte en cuatro idiomas." data-en="An art gallery in four languages.">Galería de arte en cuatro idiomas.</p>
+</article><article data-project="conectados"><div class="project-art"><img src="img/conectados.png" alt="" loading="lazy"></div>
+<h4 data-es="Conectados.es" data-en="Conectados.es">Conectados.es</h4>
+<p data-es="Programación y robótica por edades." data-en="Coding and robotics by age group.">Programación y robótica por edades.</p>
+</article>
+</div>
+<h3 class="subhead" data-es="Proyectos personales" data-en="Personal projects">Proyectos personales</h3>
+<div class="personal">
+<article data-project="bigotes"><div class="project-art">
+<img src="img/raton.gif" alt="" loading="lazy"><img src="img/gorrion.gif" alt="" loading="lazy">
+</div>
+<h4 data-es="Bigotes &amp; Plumas" data-en="Bigotes &amp; Plumas">Bigotes &amp; Plumas</h4>
+<p data-es="Una agenda para dos. Compartimos tareas, gastos y horarios de estudio, con mascotas que nos acompañan en el día a día." data-en="A planner for two. We share tasks, expenses and study schedules, with pets to keep us company.">Una agenda para dos. Compartimos tareas, gastos y horarios de estudio, con mascotas que nos acompañan en el día a día.</p>
+<small>HTML · CSS · JavaScript</small></article><article data-project="cotidyfit"><div class="project-art"><img src="img/cotidyfit.jpg" alt="" loading="lazy"></div>
+<h4 data-es="CotidyFit" data-en="CotidyFit">CotidyFit</h4>
+<p data-es="Desarrollé esta aplicación para registrar entrenamientos, comidas y hábitos y ver cómo cambian con el tiempo." data-en="I built this app to track workouts, meals and habits and see how they change over time.">Desarrollé esta aplicación para registrar entrenamientos, comidas y hábitos y ver cómo cambian con el tiempo.</p>
+<small>Flutter · Firebase</small></article><article data-project="servidor"><div class="project-art"><img src="img/servidor.svg" alt="" loading="lazy"></div>
+<h4 data-es="Servidor personal" data-en="Personal server">Servidor personal</h4>
+<p data-es="Mantengo mis webs en un VPS con Ubuntu. Cada una tiene su propio contenedor Docker para poder actualizarla por separado." data-en="I run my websites on an Ubuntu VPS. Each has its own Docker container so I can update them independently.">Mantengo mis webs en un VPS con Ubuntu. Cada una tiene su propio contenedor Docker para poder actualizarla por separado.</p>
+<small>Ubuntu · Docker · IONOS</small></article>
+</div>
+</div></section>
             <section id="skills" class="skills section-block">
                 <div class="container">
                     <div class="section-head reveal">
-                        <p class="section-kicker" data-es="Stack" data-en="Stack">Stack</p>
-                        <h2 class="section-title" data-es="Tecnologias y herramientas" data-en="Technologies and tools">Tecnologias y herramientas</h2>
+                        
+<h2 class="section-title" data-es="Tecnologías y herramientas" data-en="Technologies and tools">Tecnologías y herramientas</h2>
                     </div>
 
                     <div class="skills-grid">
-                        <article class="skills-card reveal">
-                            <h3 data-es="Lenguajes" data-en="Languages">Lenguajes</h3>
-                            <div class="skills-cloud">
-                                <span>Dart</span>
-                                <span>JavaScript</span>
-                                <span>Python</span>
-                                <span>Java</span>
-                                <span>HTML</span>
-                                <span>CSS</span>
-                                <span>PHP</span>
-                                <span>SQL</span>
-                            </div>
-                        </article>
-
-                        <article class="skills-card reveal">
-                            <h3 data-es="Frameworks y entorno" data-en="Frameworks and environment">Frameworks y entorno</h3>
-                            <div class="skills-cloud">
-                                <span>Flutter</span>
-                                <span>React</span>
-                                <span>Node.js</span>
-                                <span>Express</span>
-                                <span>Webflow</span>
-                                <span>Socket.io</span>
-                                <span>EmailJS</span>
-                            </div>
-                        </article>
-
-                        <article class="skills-card reveal">
-                            <h3 data-es="Backend y datos" data-en="Backend and data">Backend y datos</h3>
-                            <div class="skills-cloud">
-                                <span>Firebase Auth</span>
-                                <span>Cloud Firestore</span>
-                                <span>Cloud Functions</span>
-                                <span>Shared Preferences</span>
-                                <span>Supabase</span>
-                                <span>REST APIs</span>
-                                <span>PostgreSQL</span>
-                            </div>
-                        </article>
-
-                        <article class="skills-card reveal">
-                            <h3 data-es="Calidad, análisis y diseño" data-en="Quality, analysis, and design">Calidad, análisis y diseño</h3>
-                            <div class="skills-cloud">
-                                <span>JUnit</span>
-                                <span>Testing</span>
-                                <span>Web Scraping</span>
-                                <span>UI/UX</span>
-                                <span>Figma</span>
-                                <span>Inkscape</span>
-                                <span>Git</span>
-                                <span>GitHub</span>
-                            </div>
-                        </article>
-                    </div>
+<article class="skills-card"><h3 data-es="Web e interfaces" data-en="Web and UI">Web e interfaces</h3>
+<div class="skills-cloud">
+<span>Angular</span><span>TypeScript</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>Figma</span>
+</div></article><article class="skills-card"><h3 data-es="Backend y datos" data-en="Backend and data">Backend y datos</h3>
+<div class="skills-cloud">
+<span>PHP</span><span>SQL Server</span><span>MariaDB</span><span>MySQL</span>
+</div></article><article class="skills-card"><h3 data-es="Gráficos 3D" data-en="3D graphics">Gráficos 3D</h3>
+<div class="skills-cloud">
+<span>Three.js</span><span>WebGL</span><span>WebXR</span>
+</div></article><article class="skills-card"><h3 data-es="Automatización" data-en="Automation">Automatización</h3>
+<div class="skills-cloud">
+<span>Python</span><span>Apache Airflow</span><span>SQL</span>
+</div></article><article class="skills-card"><h3 data-es="Escritorio y móvil" data-en="Desktop and mobile">Escritorio y móvil</h3>
+<div class="skills-cloud">
+<span>C#</span><span>.NET</span><span>Rust</span><span>WebView2</span><span>Flutter</span><span>Firebase</span>
+</div></article><article class="skills-card"><h3 data-es="Infraestructura" data-en="Infrastructure">Infraestructura</h3>
+<div class="skills-cloud">
+<span>Docker</span><span>Linux</span><span>Windows Server</span><span>IIS</span><span>Git</span><span>Gitea</span>
+</div></article>
+</div>
                 </div>
             </section>
 
-            <section id="volunteering" class="volunteering section-block">
+            <section id="education" class="education section-block">
                 <div class="container">
-                    <div class="section-head reveal">
-                        <p class="section-kicker" data-es="Voluntariado" data-en="Volunteering">Voluntariado</p>
-                        <h2 class="section-title" data-es="Voluntariado, comunidad y divulgación" data-en="Volunteering, community, and outreach">Voluntariado, comunidad y divulgación</h2>
-                    </div>
 
-                    <div class="volunteering-grid">
-                        <article class="volunteering-card reveal">
-                            <div class="volunteering-icon"><i class="fas fa-microphone-lines"></i></div>
-                            <h3>Erasmus Experience Speaker</h3>
-                            <p class="volunteering-date" data-es="CV · participación en divulgación" data-en="CV · outreach participation">CV · participación en divulgación</p>
-                            <p data-es="Participación como speaker compartiendo mi experiencia Erasmus de forma cercana y práctica para orientar a otros estudiantes interesados en vivir una estancia internacional." data-en="Participated as a speaker sharing my Erasmus experience in a clear, practical way to guide other students interested in an international placement.">
-                                Participación como speaker compartiendo mi experiencia Erasmus de forma cercana y práctica para orientar a otros estudiantes interesados en vivir una estancia internacional.
-                            </p>
-                            <a href="https://www.facebook.com/photo?fbid=1470975721093061&set=pcb.1470975944426372&locale=es_ES" target="_blank" rel="noreferrer" class="event-link event-link-primary" data-es="<i class='fab fa-facebook-f'></i><span>Ver publicación</span>" data-en="<i class='fab fa-facebook-f'></i><span>View post</span>"><i class="fab fa-facebook-f"></i><span>Ver publicación</span></a>
-                        </article>
+<h2 class="section-title" data-es="Sobre mí" data-en="About me">Sobre mí</h2>
 
-                        <article class="volunteering-card reveal">
-                            <div class="volunteering-icon"><i class="fas fa-paw"></i></div>
-                            <h3 data-es="Voluntario en rescate animal" data-en="Animal rescue volunteer">Voluntario en rescate animal</h3>
-                            <p class="volunteering-date" data-es="Desde 2018" data-en="Since 2018">Desde 2018</p>
-                            <p data-es="Rescate, cuidado temporal y apoyo continuado a animales necesitados, manteniendo implicación activa en iniciativas de bienestar animal." data-en="Rescue, temporary care, and continued support for animals in need, with ongoing involvement in animal welfare initiatives.">
-                                Rescate, cuidado temporal y apoyo continuado a animales necesitados, manteniendo implicación activa en iniciativas de bienestar animal.
-                            </p>
-                        </article>
-
-                        <article class="volunteering-card reveal">
-                            <div class="volunteering-icon"><i class="fas fa-flask"></i></div>
-                            <h3 data-es="Educador en taller de química" data-en="Chemistry workshop educator">Educador en taller de química</h3>
-                            <p class="volunteering-date" data-es="Enero 2020" data-en="January 2020">Enero 2020</p>
-                            <p data-es="Taller divulgativo para alumnado de 13 años en I.E.S. Rambla de Nogalte, acercando STEM de forma clara y práctica." data-en="Outreach workshop for 13-year-old students at I.E.S. Rambla de Nogalte, making STEM more accessible through a clear, practical approach.">
-                                Taller divulgativo para alumnado de 13 años en I.E.S. Rambla de Nogalte, acercando STEM de forma clara y práctica.
-                            </p>
-                        </article>
-
-                        <article class="volunteering-card reveal">
-                            <div class="volunteering-icon"><i class="fab fa-github"></i></div>
-                            <h3 data-es="Open source y apoyo a comunidad" data-en="Open source and community support">Open source y apoyo a comunidad</h3>
-                            <p class="volunteering-date" data-es="Continuo" data-en="Ongoing">Continuo</p>
-                            <p data-es="Compartiendo proyectos, código y aprendizaje técnico desde GitHub y colaborando con una mentalidad abierta y didáctica." data-en="Sharing projects, code, and technical learning through GitHub while contributing with an open and practical mindset.">
-                                Compartiendo proyectos, código y aprendizaje técnico desde GitHub y colaborando con una mentalidad abierta y didáctica.
-                            </p>
-                        </article>
-                    </div>
-                </div>
+<h3 class="subhead" data-es="Formación e idiomas" data-en="Education and languages">Formación e idiomas</h3>
+<div class="catalog">
+<article><h4 data-es="Desarrollo de Aplicaciones Web" data-en="Web Application Development">Desarrollo de Aplicaciones Web</h4>
+<p data-es="Técnico Superior · IES José Planes, Murcia. Nota media de 9,2 sobre 10." data-en="Higher vocational diploma · IES José Planes, Murcia. Final grade 9.2 out of 10.">Técnico Superior · IES José Planes, Murcia. Nota media de 9,2 sobre 10.</p>
+<small>2023 – 2025</small></article><article><h4 data-es="Machine Learning" data-en="Machine Learning">Machine Learning</h4>
+<p data-es="Especialización de Andrew Ng en Coursera. Aprendizaje supervisado, no supervisado y por refuerzo." data-en="Andrew Ng’s Coursera specialisation in supervised, unsupervised and reinforcement learning.">Especialización de Andrew Ng en Coursera. Aprendizaje supervisado, no supervisado y por refuerzo.</p>
+<small>2025</small></article><article><h4 data-es="Idiomas" data-en="Languages">Idiomas</h4>
+<p data-es="Español nativo e inglés B2. Realicé prácticas de desarrollo web en Irlanda con Erasmus+." data-en="Native Spanish and B2 English. I completed a web development internship in Ireland through Erasmus+.">Español nativo e inglés B2. Realicé prácticas de desarrollo web en Irlanda con Erasmus+.</p>
+<small>Erasmus+</small></article>
+</div>
+<h3 data-es="Voluntariado y divulgación" data-en="Volunteering and outreach" class="subhead">Voluntariado y divulgación</h3>
+<div class="community">
+<article><h4 data-es="Rescate y acogida de animales" data-en="Animal rescue and fostering">Rescate y acogida de animales</h4>
+<p data-es="Desde 2018 colaboro en el rescate y cuidado temporal de animales que necesitan un hogar." data-en="Since 2018 I’ve helped rescue and foster animals in need of a home.">Desde 2018 colaboro en el rescate y cuidado temporal de animales que necesitan un hogar.</p></article><article><h4 data-es="Erasmus Experience Speaker" data-en="Erasmus Experience Speaker">Erasmus Experience Speaker</h4>
+<p data-es="Compartí con otros estudiantes mi experiencia haciendo prácticas de desarrollo web en Irlanda." data-en="I spoke to students about my web development internship in Ireland.">Compartí con otros estudiantes mi experiencia haciendo prácticas de desarrollo web en Irlanda.</p>
+<a data-es="Ver publicación ↗" data-en="View post ↗" href="https://www.facebook.com/photo?fbid=1470975721093061&amp;set=pcb.1470975944426372&amp;locale=es_ES" target="_blank" rel="noreferrer">Ver publicación ↗</a></article>
+</div>
+</div>
             </section>
+
+            
 
             <section id="contact" class="contact section-block">
                 <div class="container contact-layout">
                     <div class="contact-panel reveal">
-                        <p class="section-kicker" data-es="Contacto" data-en="Contact">Contacto</p>
-                        <h2 class="section-title left" data-es="Disponible para proyectos, producto y colaboraciones" data-en="Available for projects, product work, and collaborations">Disponible para proyectos, producto y colaboraciones</h2>
-                        <p class="contact-lead" data-es="Si necesitas ayuda con una app Flutter, una web profesional, una automatización técnica o el desarrollo de un MVP con estructura real, podemos hablar." data-en="If you need help with a Flutter app, a professional website, technical automation, or building an MVP with real structure, we can talk.">
-                            Si necesitas ayuda con una app Flutter, una web profesional, una automatización técnica o el desarrollo de un MVP con estructura real, podemos hablar.
-                        </p>
+                        
+<h2 class="section-title left" data-es="Hablemos" data-en="Get in touch">Hablemos</h2>
 
                         <div class="contact-list">
                             <div class="contact-item">
-                                <i class="fas fa-envelope"></i>
-                                <span>miguelahidalgo03@gmail.com</span>
+                                
+                                <a href="mailto:miguelahidalgo03@gmail.com">miguelahidalgo03@gmail.com</a>
                             </div>
                             <div class="contact-item">
-                                <i class="fas fa-phone"></i>
-                                <span>+34 644 595 576</span>
+                                
+                                <a href="tel:+34644595576">+34 644 595 576</a>
                             </div>
                             <div class="contact-item">
-                                <i class="fas fa-location-dot"></i>
+                                
                                 <span data-es="Puerto Lumbreras, Murcia, España" data-en="Puerto Lumbreras, Murcia, Spain">Puerto Lumbreras, Murcia, España</span>
                             </div>
                         </div>
 
                         <div class="contact-link-groups">
                             <div>
-                                <h3 data-es="Perfiles" data-en="Profiles">Perfiles</h3>
+                                
                                 <div class="contact-links-inline">
                                     <a href="https://github.com/MiguelAngelHidalgo03" target="_blank" rel="noreferrer">GitHub</a>
                                     <a href="https://www.linkedin.com/in/miguelangelhidalgomartinez/" target="_blank" rel="noreferrer">LinkedIn</a>
@@ -581,16 +328,6 @@
                                 </div>
                             </div>
 
-                            <div>
-                                <h3>CotidyFit</h3>
-                                <div class="contact-links-inline">
-                                    <a href="https://cotidyfit.com" target="_blank" rel="noreferrer">Web</a>
-                                    <a href="https://www.instagram.com/cotidyfit/" target="_blank" rel="noreferrer">Instagram</a>
-                                    <a href="https://www.linkedin.com/company/cotidyfit" target="_blank" rel="noreferrer">LinkedIn</a>
-                                    <a href="https://www.youtube.com/channel/UCDqiJDY9mbyR-KXjl0esgXg" target="_blank" rel="noreferrer">YouTube</a>
-                                    <a href="https://www.tiktok.com/@cotidyfit?lang=es-419" target="_blank" rel="noreferrer">TikTok</a>
-                                </div>
-                            </div>
                         </div>
                     </div>
 
@@ -620,12 +357,12 @@
 
         <footer class="footer">
             <div class="container footer-content">
-                <p>&copy; 2026 Miguel Ángel Hidalgo Martínez</p>
-                <p data-es="Diseño, desarrollo y automatización con criterio técnico." data-en="Design, development, and automation with technical clarity.">Diseño, desarrollo y automatización con criterio técnico.</p>
-            </div>
+                <p>© 2026 Miguel Ángel Hidalgo Martínez</p>
+            <a href="#home" data-es="Volver al inicio ↑" data-en="Back to top ↑">Volver al inicio ↑</a>
+</div>
         </footer>
     </div>
 
-    <script src="index.js"></script>
+    <script src="proyectos.js"></script><script src="index.js"></script>
 </body>
 </html>
